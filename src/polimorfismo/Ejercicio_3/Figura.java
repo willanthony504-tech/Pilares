@@ -5,3 +5,5 @@ public class Figura {
         return 0;
     }
 }
+
+
